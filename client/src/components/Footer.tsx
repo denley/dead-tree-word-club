@@ -10,11 +10,10 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.2fr_1fr] md:items-center">
         <div>
           <h2 className="font-display text-2xl font-semibold">
-            Never miss a meeting
+            Club calendar
           </h2>
           <p className="mt-2 max-w-md font-body leading-relaxed text-cream/70">
-            Subscribe to the club calendar and every meeting turns up on your
-            phone as soon as it's set, and moves if the plan changes.
+            Subscribe for new meetings and date changes, or download a one-off copy.
           </p>
           <div className="mt-5 flex flex-wrap gap-3 font-ui text-sm">
             <a
@@ -37,9 +36,6 @@ export function Footer() {
             Dead Tree <span className="text-gold">Word Club</span>
           </p>
           <p className="mt-1">Reading together since January 2026.</p>
-          <p className="mt-1">
-            Books on loan from the library, opinions entirely our own.
-          </p>
         </div>
       </div>
     </footer>

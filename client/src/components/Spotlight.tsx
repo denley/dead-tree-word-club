@@ -157,9 +157,7 @@ function Feature({
           </>
         ) : (
           <p className="mt-8 max-w-prose font-body text-[1.07rem] leading-[1.75] text-ink-soft">
-            The library's list leaves this month to us, so there's no kit to
-            collect. Once we've chosen the book it will show up here, with a
-            link to grab a copy.
+            We’re choosing our own book this month. There’s no library kit.
           </p>
         )}
       </div>
@@ -239,14 +237,11 @@ function MeetingPanel({
           <div className="font-ui text-sm leading-snug">
             {status === "discussed" ? (
               <p className="text-muted">
-                Done and dusted. The date wasn't recorded here.
+                Meeting date unknown.
               </p>
             ) : (
               <>
                 <p className="font-semibold text-ink">Date to be decided</p>
-                <p className="mt-0.5 text-muted">
-                  It'll appear here once it's set.
-                </p>
               </>
             )}
           </div>

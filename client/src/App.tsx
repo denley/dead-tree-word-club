@@ -174,9 +174,6 @@ function Brand() {
         <span className="block font-display text-xl font-semibold leading-tight tracking-wide sm:text-2xl">
           Dead Tree <span className="text-gold">Word Club</span>
         </span>
-        <span className="block font-ui text-[11px] uppercase tracking-[0.22em] text-cream/50">
-          A book a month, together
-        </span>
       </span>
     </a>
   );

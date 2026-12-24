@@ -34,11 +34,8 @@ export function ReadingList({ calendar, statuses, selected, onSelect }: Props) {
     <section id="list" className="scroll-mt-6">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="font-ui text-xs uppercase tracking-[0.25em] text-sienna">
-            The reading list
-          </p>
-          <h2 className="mt-1 font-display text-3xl font-bold text-forest sm:text-4xl">
-            A year of books
+          <h2 className="font-display text-3xl font-bold text-forest sm:text-4xl">
+            Reading list
           </h2>
         </div>
         <div
